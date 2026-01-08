@@ -57,7 +57,7 @@ const HeroSection = () => {
       {/* Right Image Area */}
       <div className="w-full md:w-1/2 relative h-[500px] md:h-auto overflow-hidden">
         <Image 
-          src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/f86b5a40-7742-4cbb-8507-30ce24e8a109-resore-com/assets/images/home-page-first-section-1-12.webp" 
+          src="https://images.unsplash.com/photo-1505693413171-293669746a5c?q=80&w=2070&auto=format&fit=crop" 
           alt="Person resting in a serene environment"
           fill
           priority

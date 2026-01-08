@@ -16,14 +16,14 @@ export default function ExpertTestimonial() {
   const [isOpen, setIsOpen] = useState(false);
 
   // Expert data - Adapted for Sleep Science
-  const expert = {
-    name: "Dr. Marcus Chen",
-    role: "Sleep Scientist",
-    title: "Dr. Marcus on Circadian Health",
-    shortQuote: "Sleep science expert says...",
-    image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/f86b5a40-7742-4cbb-8507-30ce24e8a109-resore-com/assets/images/skin-expert-1-22.webp",
-    fullTestimonial: `I’m passionate about circadian biology and cognitive health. It’s easy to forget how fundamental deep, restorative rest is to our daily performance. Many people optimize their diet and exercise but ignore the chemical environment of their sleep space. I love the integration of Silverbac™ technology in the Sleeping Daily textile line because it ensures a hypoallergenic environment free from common triggers. Maintaining a clean, soft surface against your skin isn't just about comfort; it's about reducing cortisol spikes and ensuring your body stays in a parasympathetic state throughout the night. Plus, the aesthetic perfectly complements a mindful bedroom design.`
-  };
+    const expert = {
+      name: "Dr. Marcus Chen",
+      role: "Sleep Scientist",
+      title: "Dr. Marcus on Circadian Health",
+      shortQuote: "Sleep science expert says...",
+      image: "https://images.unsplash.com/photo-1559839734-2b71f1536783?q=80&w=2070&auto=format&fit=crop",
+      fullTestimonial: `I’m passionate about circadian biology and cognitive health. It’s easy to forget how fundamental deep, restorative rest is to our daily performance. Many people optimize their diet and exercise but ignore the neurological environment of their sleep. I love the integration of AI-driven routines in the Sleeping Daily platform because it ensures a personalized approach to recovery. Maintaining a consistent circadian rhythm isn't just about feeling rested; it's about reducing long-term stress markers and ensuring your brain stays in an optimal state for memory consolidation and emotional processing.`
+    };
 
   return (
     <section className="relative w-full py-[120px] bg-[#F5F1E9] flex flex-col items-center justify-center overflow-hidden">

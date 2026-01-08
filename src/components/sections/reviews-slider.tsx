@@ -16,25 +16,25 @@ const REVIEWS = [
     id: 1,
     author: "Linh M.",
     rating: 5,
-    text: "Your products are a game changer - super soft, plush, and great for reducing frizz. It’s helped clear up my body acne and ingrown hairs. I got the white set with the face towel duo and love it.",
-    date: "May 16, 2025",
-    mentioning: "FACE TOWEL, BODY TOWEL"
+    text: "The AI Coach is a game changer. It's like having a sleep scientist in my pocket. My deep sleep has increased by 40% since I started following the personalized protocols.",
+    date: "Jan 05, 2026",
+    mentioning: "AI COACH, DEEP SLEEP PROTOCOL"
   },
   {
     id: 2,
     author: "Judith H.",
     rating: 5,
-    text: "I’ve had my towel for about four years. I’ve now gifted 9 other people with towels and face towels. I love them.",
-    date: "May 20, 2025",
-    mentioning: "FACE TOWEL"
+    text: "I’ve struggled with insomnia for years. Sleeping Daily helped me understand my circadian rhythm and finally get the rest I need. The soundscapes are incredible.",
+    date: "Dec 20, 2025",
+    mentioning: "SOUNDSCAPES, CIRCADIAN ALIGNMENT"
   },
   {
     id: 3,
     author: "Anna R.",
     rating: 5,
-    text: "Amazing product! These are incredibly soft and dry quickly, so bacteria doesn’t stick around. The material is excellent and infused with antimicrobial technology that starts working after just a few uses. My skin feels way healthier.",
-    date: "Mar 10, 2025",
-    mentioning: "FACE TOWEL"
+    text: "Amazing platform! The content library is so curated and high quality. I use the evening wind down meditation every single night now. My morning brain fog is completely gone.",
+    date: "Dec 15, 2025",
+    mentioning: "CONTENT LIBRARY, MEDITATION"
   }
 ];
 
@@ -53,16 +53,16 @@ const ReviewsSlider: React.FC = () => {
                   <span className="text-[12px] font-mono font-medium tracking-wider">4.9/5.0</span>
                 </div>
                 <span className="text-[12px] font-mono font-medium text-muted-foreground tracking-widest uppercase">
-                  289 REVIEWS
+                  2,840 REVIEWS
                 </span>
               </div>
               
               <h2 className="text-5xl md:text-7xl font-display text-primary mb-6">
-                Reviews
+                Real Results.
               </h2>
               
               <p className="text-body-16 text-muted-foreground max-w-md">
-                Our overall rating is 4.9 out of 5 stars from over 289 reviews.
+                Join thousands of others who have transformed their cognitive recovery with Sleeping Daily.
               </p>
             </div>
 
@@ -88,7 +88,7 @@ const ReviewsSlider: React.FC = () => {
                   </span>
                   <div className="flex items-center gap-2">
                     <span className="text-[11px] font-mono text-muted-foreground uppercase tracking-widest">
-                      MENTIONING:
+                      USING:
                     </span>
                     <span className="text-[11px] font-mono text-primary font-medium underline decoration-border underline-offset-4 tracking-widest">
                       {REVIEWS[0].mentioning}
@@ -109,8 +109,8 @@ const ReviewsSlider: React.FC = () => {
           {/* Right Column: Lifestyle Image */}
           <div className="w-full lg:w-1/2 relative aspect-[4/5] rounded-lg overflow-hidden group">
             <Image 
-              src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/f86b5a40-7742-4cbb-8507-30ce24e8a109-resore-com/assets/images/home-page-seventh-section-1-24.webp"
-              alt="Peaceful lifestyle setting with focus on wellness items"
+              src="https://images.unsplash.com/photo-1512918728675-ed7a9ecddfe0?q=80&w=2070&auto=format&fit=crop"
+              alt="Peaceful luxury bedroom setting"
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -118,12 +118,12 @@ const ReviewsSlider: React.FC = () => {
             
             {/* Glassmorphic Secondary Product Overlay */}
             <div className="absolute bottom-8 right-8 w-40 h-40 glass-ui rounded-lg p-4 flex items-center justify-center">
-              <div className="relative w-full h-full">
+              <div className="relative w-full h-full overflow-hidden rounded-md">
                 <Image 
-                  src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/f86b5a40-7742-4cbb-8507-30ce24e8a109-resore-com/assets/images/home-page-seventh-section-2-25.webp"
+                  src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=2070&auto=format&fit=crop"
                   fill
-                  alt="Review product detail"
-                  className="object-contain p-2"
+                  alt="Review sleep detail"
+                  className="object-cover"
                 />
               </div>
             </div>

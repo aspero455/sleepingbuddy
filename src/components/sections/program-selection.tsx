@@ -19,14 +19,14 @@ const programs = [
     id: 'daily-routine',
     title: 'Daily Routine Plan',
     priceLabel: 'STARTING AT $49.50',
-    imageUrl: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/f86b5a40-7742-4cbb-8507-30ce24e8a109-resore-com/assets/images/Product_Page_Body_Towel_White_4-15.webp',
+    imageUrl: 'https://images.unsplash.com/photo-1520206159579-539b5b76a6cd?q=80&w=2071&auto=format&fit=crop',
     alt: 'Daily Restorative Routine Navigation',
   },
   {
     id: 'deep-sleep',
     title: 'Deep Sleep Protocol',
     priceLabel: 'STARTING AT $69.50',
-    imageUrl: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/f86b5a40-7742-4cbb-8507-30ce24e8a109-resore-com/assets/images/product-face-towel-2-14.webp',
+    imageUrl: 'https://images.unsplash.com/photo-1511295742364-917e70351cab?q=80&w=2070&auto=format&fit=crop',
     alt: 'Deep Sleep Guided Protocol Navigation',
   },
 ];

@@ -47,15 +47,15 @@ const AdvantagesSlider = () => {
   return (
     <section className="relative w-full h-[100vh] min-h-[600px] overflow-hidden bg-[#1A1C22]">
       {/* Background visual - Serene dark-textured sleep-themed visual */}
-      <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-black/40 z-10" />
-        <Image
-          src="https://images.unsplash.com/photo-1541480601022-2308c0f02487?q=80&w=2070&auto=format&fit=crop"
-          alt="Deep Rest Visual"
-          fill
-          className="object-cover grayscale"
-          priority
-        />
+        <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 bg-black/60 z-10" />
+          <Image
+            src="https://images.unsplash.com/photo-1511295742364-917e70351cab?q=80&w=2070&auto=format&fit=crop"
+            alt="Deep Rest Visual"
+            fill
+            className="object-cover"
+            priority
+          />
         {/* Subtle texture overlay for premium feel */}
         <div 
           className="absolute inset-0 opacity-10 pointer-events-none z-20" 

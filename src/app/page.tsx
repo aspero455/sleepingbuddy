@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Image from 'next/image';
 import HeroSection from "@/components/sections/hero";
 import AdvantagesSlider from "@/components/sections/advantages-slider";
 import BrandQuote from "@/components/sections/brand-quote";
@@ -52,17 +53,18 @@ export default function Home() {
               </Button>
             </div>
             <div className="relative aspect-[4/5] bg-[#F5F1E9] rounded-2xl overflow-hidden shadow-2xl border border-[#D1CDC4]">
-               <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-[#1A1C22] to-[#2C3E50]">
+               <Image 
+                 src="https://images.unsplash.com/photo-1675271591211-126ad94e495d?q=80&w=2070&auto=format&fit=crop"
+                 alt="AI Sleep Coach Neural Interface"
+                 fill
+                 className="object-cover"
+               />
+               <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
                   <div className="text-center p-8">
                     <div className="w-24 h-24 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center mx-auto mb-6">
                       <Sparkles size={40} className="text-white animate-pulse" />
                     </div>
-                    <div className="space-y-4 max-w-[300px] mx-auto">
-                      <div className="h-4 w-4/5 bg-white/20 rounded-full mx-auto" />
-                      <div className="h-4 w-full bg-white/20 rounded-full" />
-                      <div className="h-4 w-3/4 bg-white/20 rounded-full mx-auto" />
-                    </div>
-                    <div className="mt-12 text-white/40 text-[10px] font-mono uppercase tracking-widest">
+                    <div className="mt-12 text-white/80 text-[10px] font-mono uppercase tracking-widest bg-black/40 px-4 py-2 rounded-full backdrop-blur-sm">
                       AI Neural Engine Active
                     </div>
                   </div>
