@@ -14,6 +14,7 @@ import { ContentLibrary } from "@/components/content-library";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Check, Sparkles } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 export default function Home() {
   return (
