@@ -1,84 +1,87 @@
+"use client";
+
 import React from 'react';
+import Image from 'next/image';
+import { Play, Brain, Sparkles } from 'lucide-react';
 
 /**
  * InnovationVideo Section
  * 
- * This component clones the "Innovation Meets Craftsmanship" section with requested modifications:
- * - Replaces textile video with a conceptual video of neural pathways/calming environments.
- * - Maintains serif typography and "Discover Science" button.
- * - Adheres to the light theme and "Deep Night" palette guidance.
+ * Redesigned with night-friendly dark aesthetic featuring neural visualization.
  */
 
 const InnovationVideo: React.FC = () => {
-  // Using the provided conceptual video assets from the list
-  const videoSrc = "https://cdn.shopify.com/videos/c/o/v/d17a523e1f1744b987ec202113f7f0ff.mp4";
-
   return (
-    <section className="bg-[#F5F1E9] section-spacing flex flex-col items-center overflow-hidden">
-      <div className="container flex flex-col items-center">
+    <section className="relative bg-gradient-to-b from-[#0d1528] via-[#1a1f3a] to-[#0a0f1c] section-spacing flex flex-col items-center overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-[#6b5b95]/5 rounded-full blur-[150px]" />
+      <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-[#2d6a73]/5 rounded-full blur-[120px]" />
+
+      <div className="container relative z-10 flex flex-col items-center">
         {/* Tag Label */}
         <div className="mb-12">
-          <span className="bg-[#2C3E50] text-[#F5F1E9] text-caps-mono px-4 py-1.5 rounded-full flex items-center gap-2">
-            <span className="w-1.5 h-1.5 bg-[#F5F1E9] rounded-full"></span>
+          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#6b5b95]/20 to-[#4c3f91]/20 backdrop-blur-sm border border-[#6b5b95]/30 text-[#c4b7e0] text-[11px] font-mono tracking-widest uppercase">
+            <Brain size={14} />
             Science Backed
           </span>
         </div>
 
         {/* Heading */}
-        <h2 className="font-display text-[48px] md:text-[84px] text-[#1A1C22] text-center leading-[1.1] mb-16 max-w-[900px]">
+        <h2 className="font-display text-[48px] md:text-[72px] lg:text-[84px] text-white text-center leading-[1.1] mb-16 max-w-[900px]">
           Innovation Meets <br />
-          Craftsmanship
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7dd3c8] to-[#9d8ccc]">Craftsmanship</span>
         </h2>
 
-        {/* Video Container */}
-        <div className="w-full max-w-[1240px] aspect-[16/9] rounded-[8px] overflow-hidden relative mb-12 shadow-sm">
-          <video
-            src={videoSrc}
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover"
+        {/* Video Container with Image */}
+        <div className="w-full max-w-[1240px] aspect-[16/9] rounded-3xl overflow-hidden relative mb-12 shadow-2xl shadow-[#6b5b95]/20 border border-white/10 group">
+          <Image
+            src="/images/sleep-waves.png"
+            alt="Neural pathways visualization"
+            fill
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
+
+          {/* Gradient Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1c]/80 via-[#0a0f1c]/20 to-transparent" />
+
+          {/* Play Button Overlay */}
+          <div className="absolute inset-0 flex items-center justify-center">
+            <button className="w-24 h-24 rounded-full bg-gradient-to-br from-[#7dd3c8] to-[#6b5b95] flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300 group/play">
+              <Play size={32} fill="white" className="text-white ml-1" />
+            </button>
+          </div>
+
+          {/* Duration Badge */}
+          <div className="absolute bottom-6 right-6 bg-black/50 backdrop-blur-md px-4 py-2 rounded-full text-[11px] font-mono text-white flex items-center gap-2">
+            <Sparkles size={12} className="text-[#7dd3c8]" />
+            Watch the Science • 2:30
+          </div>
         </div>
 
         {/* Details & Copy */}
         <div className="flex flex-col items-center text-center max-w-[680px]">
-          <p className="text-caps-mono text-[#737373] mb-6 tracking-[0.1em]">
-            NEURAL PATHWAYS, CIRCADIAN ALIGNMENT, DEEP REM CYCLES
+          <p className="text-[11px] font-mono text-[#7a8299] mb-6 tracking-[0.1em] uppercase">
+            NEURAL PATHWAYS • CIRCADIAN ALIGNMENT • DEEP REM CYCLES
             <br />
             TESTED FOR OPTIMAL COGNITIVE RECOVERY
           </p>
-          
-          <p className="font-sans text-[16px] md:text-[18px] text-[#1A1C22] leading-relaxed mb-12">
-            Our science-driven methodology was developed to help your mind reach deep tranquility. 
-            Sleeping Daily routines allow your brain to cycle effectively through recovery phases, 
+
+          <p className="font-sans text-[16px] md:text-[18px] text-[#a0a8c0] leading-relaxed mb-12">
+            Our science-driven methodology was developed to help your mind reach deep tranquility.
+            Sleeping Daily routines allow your brain to cycle effectively through recovery phases,
             boosting a healthier, more refreshed mental state every morning.
           </p>
 
           {/* Action Button */}
-          <a 
+          <a
             href="/science"
-            className="inline-flex items-center justify-center px-12 py-5 bg-[#1A1C22] text-[#F5F1E9] font-mono text-[12px] uppercase tracking-[0.1em] transition-all hover:bg-[#2C3E50]"
+            className="inline-flex items-center justify-center gap-3 px-10 py-4 bg-gradient-to-r from-[#6b5b95] to-[#4c3f91] text-white font-mono text-[12px] uppercase tracking-[0.1em] rounded-full transition-all hover:shadow-[0_0_30px_rgba(107,91,149,0.4)] hover:scale-[1.02]"
           >
+            <Brain size={16} />
             Discover Science
           </a>
         </div>
       </div>
-
-      <style jsx global>{`
-        .text-caps-mono {
-          font-family: var(--font-mono);
-          font-size: 12px;
-          font-weight: 500;
-          text-transform: uppercase;
-          letter-spacing: 0.1em;
-        }
-        .section-spacing {
-          padding-top: clamp(80px, 10vw, 160px);
-          padding-bottom: clamp(80px, 10vw, 160px);
-        }
-      `}</style>
     </section>
   );
 };

@@ -33,6 +33,13 @@ yarn-error.log*
 # vercel
 .vercel
 
+.env
+.env.local
+.env.*.local
+.orchids
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel

@@ -15,10 +15,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className="antialiased font-sans bg-background text-foreground">
+    <html lang="en" className="dark">
+      <body className="antialiased font-sans bg-[#0a0f1c] text-white">
         <Header />
-        <main>{children}</main>
+        <main className="pt-[120px]">{children}</main>
         <Footer />
         <AISleepCoach />
       </body>
